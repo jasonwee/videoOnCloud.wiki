@@ -9,3 +9,6 @@ Welcome to the videoOnCloud wiki!
 
 ### General Code Conventions
 * consistent! 
+
+### Running this project in eclipse
+write me!
